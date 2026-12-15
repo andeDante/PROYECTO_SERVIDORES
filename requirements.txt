@@ -1,0 +1,10 @@
+# Manipulación de datos y cálculo numérico
+numpy>=1.26.0
+pandas>=2.2.0
+
+# Estadística, pruebas de hipótesis y series de tiempo (Fases 3 a 8)
+scipy>=1.12.0
+statsmodels>=0.14.1
+
+# Métricas de evaluación y modelos complementarios de aprendizaje (Fases 6 y 10)
+scikit-learn>=1.4.0

@@ -1,0 +1,15 @@
+{
+    "servidor_id": "system-10",
+    "filas_finales": 86401,
+    "num_cortes_temporales": 0,
+    "max_corte_horas": 0.0,
+    "ram_total_bytes": 33647591424.0,
+    "tiene_sensor_termico": true,
+    "columnas_constantes_eliminadas": [
+        "sys-mem-swap-total",
+        "sys-mem-swap-free",
+        "sys-mem-total",
+        "server-up"
+    ],
+    "filas_remuestreo_15min": 2881
+}

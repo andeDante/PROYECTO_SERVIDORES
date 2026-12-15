@@ -1,0 +1,39 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Datos pesados (evita exceder límites de GitHub y mantiene el repo limpio)
+data/original/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.pkl
+*.csv
+!resumen_auditoria_fase1.csv
+
+# Modelos entrenados pesados
+models/*.pkl
+models/*.joblib
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+
+# Configuración de IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
